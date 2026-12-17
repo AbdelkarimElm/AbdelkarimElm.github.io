@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdelkarim El Massaoudi</title>
+<meta name="claude:search" content="Portfolio personnel d'un étudiant en Master data : présentation, projets de data science, de machine learning, de NLP et de data engineering, expérience, certifications, compétences et contact. Page sobre en blanc et bleu avec photo, des cartes de projets et des liens vers GitHub et LinkedIn. Aussi appelé site CV ou page personnelle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#1b1f24,#e9ecef);--soft:light-dark(#5c6670,#a5adb6);--card:light-dark(#f5f7f9,#1a1d21);--line:light-dark(#e1e5ea,#2b3036);--teal:light-dark(#1f4e8c,#8fb2e6);--claret:light-dark(#1f4e8c,#8fb2e6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Inter",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:700;letter-spacing:-0.01em;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,42px);margin-bottom:24px}
+a{color:var(--teal)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+img,svg{max-width:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-weight:800;margin-right:auto}
+nav .links{display:flex;gap:18px;overflow-x:auto}
+nav .links a{color:var(--ink);text-decoration:none;font-weight:500;flex:none;padding:10px 0}
+nav .links a:hover{color:var(--teal)}
+</style>
+<nav><div class="wrap"><b>A. El Massaoudi</b><div class="links scroll"><a href="#experience">Expérience</a><a href="#projets">Projets</a><a href="#certifications">Certifications</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,56px);margin-bottom:18px}
+.hero .lead{font-size:18px;color:var(--soft);max-width:56ch;margin:0 0 26px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tags span{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px 14px;font-size:14px;font-weight:500}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;background:var(--teal);color:#fff}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--claret);outline-offset:3px}
+.avail{margin-top:22px;font-size:15px;color:var(--soft)}
+.avail strong{color:var(--claret)}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band"><div class="wrap hero">
+<div>
+<h1>Abdelkarim El Massaoudi</h1>
+<p class="lead">Étudiant en Master Informatique parcours DCI (Donnée Connaissances Intelligence) à l'Université Paris Cité, je m'intéresse à la data science et à l'analyse de données. J'aime analyser les données, en dégager des tendances et concevoir des solutions qui répondent à des problèmes concrets.</p>
+<div class="tags"><span>Data Science</span><span>Analyse de données</span><span>Machine Learning</span><span>Business Intelligence</span></div>
+<div class="btns"><a class="btn" href="#projets">Voir mes projets</a><a class="btn alt" href="https://github.com/AbdelkarimElm">GitHub</a></div>
+<p class="avail">Je recherche un <strong>stage de fin d'études de 6 mois</strong> à partir de février 2027.</p>
+</div>
+<div class="portrait"><div class="frame"><img src="img/photo.jpg" alt="Photo d’Abdelkarim El Massaoudi"></div></div>
+</div></header>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.item{border-left:2px solid var(--line);padding:4px 0 4px 18px;margin-bottom:26px}
+.item h3{font-size:20px;margin-bottom:4px;line-height:1.25}
+.item .meta{color:var(--soft);font-size:15px;margin-bottom:8px}
+.item ul{margin:0;padding-left:18px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="experience"><div class="wrap two">
+<div>
+<h2>Expérience</h2>
+<div class="item"><h3>Data Analyst Freelance · Fiverr</h3><div class="meta">Paris · Sept 2026 – aujourd'hui</div>
+<ul><li>Échanges avec chaque client pour comprendre ses besoins et définir les indicateurs à suivre.</li><li>Extraction, nettoyage et transformation de données (CSV, Excel, JSON, API) avec Python et SQL.</li><li>Conception de tableaux de bord Power BI (modélisation, mesures DAX) et documentation pour les clients.</li></ul></div>
+</div>
+<div>
+<h2>Formation</h2>
+<div class="item"><h3>Master Informatique parcours DCI (Donnée Connaissances Intelligence)</h3><div class="meta">Université Paris Cité · 2025 – aujourd'hui</div>
+<p style="margin:0">Machine Learning, Deep Learning, Big Data, Gestion et qualité des données, Intégration et extraction sémantique, Séries temporelles, Business Intelligence.</p></div>
+<div class="item"><h3>Licence Informatique</h3><div class="meta">Université Paris Cité · 2021 – 2025</div>
+<p style="margin:0">Mathématiques, Algorithmique, Programmation (Python, Java, C), Bases de données.</p></div>
+</div>
+</div></section>
+
+<style>
+.proj{background:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
+.p{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.p figure{margin:0;aspect-ratio:16/9;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.p figure img{display:block;width:100%;height:100%;object-fit:contain}
+.p figcaption{display:none}
+.p .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.p h3{font-size:20px;line-height:1.2}
+.p .kind{font-size:14px;color:var(--teal);font-weight:600}
+.p ul{margin:0;padding-left:18px}
+.p li{margin-bottom:6px}
+.p .stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.p .stack span{font-size:13px;font-weight:600;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:4px 9px}
+</style>
+<section class="band proj" id="projets"><div class="wrap">
+<h2>Projets</h2>
+<div class="grid" id="plist"><article class="p"><figure><img src="img/feux.jpg" alt="Carte du risque de feux de forêt au Portugal" loading="lazy"></figure><div class="top"><div><div class="kind">Machine learning · Big Data</div><h3>Prédiction du risque de feux de forêt au Portugal</h3></div></div><ul><li>Objectif : cartographier le risque d’incendie au Portugal à partir de 6 sources (climat, satellite, altitude, sols, forêts).</li><li>Méthode : grille de 1 km (environ 89 000 points), comparaison de modèles et validation par blocs géographiques.</li><li>Résultat : une carte du risque évaluée sur des zones non vues, sans fuite de données spatiale.</li></ul><a href="https://github.com/AbdelkarimElm/data-driven-wildfire-prediction-portugal">Code sur GitHub</a><div class="stack"><span>Python</span><span>LightGBM</span><span>XGBoost</span><span>scikit-learn</span><span>Géospatial</span></div></article><article class="p"><figure><img src="img/etl.svg" alt="Schéma en étoile d’un entrepôt de données des ventes" loading="lazy"></figure><div class="top"><div><div class="kind">Data engineering · BI</div><h3>Pipeline ETL et entrepôt de données des ventes</h3></div></div><ul><li>Objectif : centraliser et suivre les données de ventes issues de plusieurs sources.</li><li>Méthode : entrepôt en étoile, chargement quotidien, journalisation et contrôles qualité.</li><li>Résultat : tableau de bord Power BI de 4 pages (ventes, clients, chiffre d’affaires).</li></ul><div class="stack"><span>SQL Server</span><span>SSIS</span><span>T-SQL</span><span>Power BI</span></div></article><article class="p"><figure><img src="img/recherche.jpg" alt="Projection en deux dimensions des documents et requêtes, colorés par catégorie" loading="lazy"></figure><div class="top"><div><div class="kind">NLP · Recherche d'information</div><h3>Moteur de recherche documentaire hybride</h3></div></div><ul><li>Objectif : retrouver les documents pertinents parmi 216 000.</li><li>Méthode : BM25+ et recherche sémantique par embeddings, classification puis reranking.</li><li>Résultat : 4ᵉ sur 15 équipes en compétition Kaggle.</li></ul><a href="https://github.com/AbdelkarimElm/information-retrieval-engine">Code sur GitHub</a><div class="stack"><span>Python</span><span>Embeddings</span><span>BM25</span><span>scikit-learn</span></div></article><article class="p"><figure><img src="img/temporel.jpg" alt="Frise chronologique d’événements extraits d’un texte sur la crise des missiles de Cuba" loading="lazy"></figure><div class="top"><div><div class="kind">NLP · Projet de master, équipe de 3</div><h3>Extraction d'entités et de relations temporelles</h3></div></div><ul><li>Objectif : extraire dates, événements et leurs relations dans 133 textes, puis les interroger en SQL.</li><li>Méthode : règles HeidelTime et modèles RoBERTa affinés, comparés à un LLM.</li><li>Résultat : F1 de 0,92 sur les expressions temporelles (contre 0,79 pour la première version).</li></ul><div class="stack"><span>Python</span><span>PyTorch</span><span>Hugging Face</span><span>spaCy</span><span>HeidelTime</span><span>SQL</span></div></article><article class="p"><figure><img src="img/ter.jpg" alt="Carte de chaleur des liens entre concepts de l’ontologie et émotions" loading="lazy"></figure><div class="top"><div><div class="kind">NLP · Ingénierie des connaissances</div><h3>Annotation de corpus de tweets guidée par ontologie</h3></div></div><ul><li>Objectif : enrichir des corpus de tweets, déjà annotés en émotions, à partir d’une ontologie.</li><li>Méthode : annotation lexicale et sémantique, puis analyse statistique (Chi-2, V de Cramér).</li><li>Résultat : des liens identifiés entre certains concepts et les émotions.</li></ul><div class="stack"><span>Python</span><span>owlready2</span><span>OWL</span><span>Stanza</span><span>pandas</span></div></article><article class="p"><figure><img src="img/argumentation.jpg" alt="Graphe d’arguments reliés par des attaques" loading="lazy"></figure><div class="top"><div><div class="kind">IA symbolique · Projet individuel</div><h3>Solveur d’argumentation</h3></div></div><ul><li>Objectif : décider si des arguments sont acceptables dans un graphe d’attaques.</li><li>Méthode : recherche par retour arrière avec élagage et heuristique MRV.</li><li>Résultat : moins de 4 ms par requête sur les six graphes de test.</li></ul><div class="stack"><span>Python</span><span>Théorie des graphes</span><span>Satisfaction de contraintes</span></div></article><article class="p"><figure><img src="img/eventhub.svg" alt="Maquette illustrative d’une liste d’événements avec inscription" loading="lazy"></figure><div class="top"><div><div class="kind">Développement web · Équipe de 3</div><h3>EventHub : événements et participants</h3></div></div><ul><li>Objectif : gérer des événements, des participants et des inscriptions.</li><li>Méthode : API REST, interface React et droits selon trois rôles.</li><li>Résultat : application mise en ligne sur Render et Vercel.</li></ul><a href="https://github.com/AbdelkarimElm/eventhub">Code sur GitHub</a><div class="stack"><span>Django REST Framework</span><span>React</span><span>PostgreSQL</span></div></article><article class="p"><figure><img src="img/erp.svg" alt="Illustration d’un tableau de bord de pharmacie" loading="lazy"></figure><div class="top"><div><div class="kind">Génie logiciel · Projet en équipe</div><h3>ERP de gestion de pharmacie</h3></div></div><ul><li>Objectif : gérer les ventes, ordonnances, stocks, commandes et personnel d’une pharmacie.</li><li>Méthode : API Spring Boot sécurisée (JWT) et client de bureau JavaFX.</li><li>Résultat : application à cinq profils, avec la base publique des médicaments importée.</li></ul><div class="stack"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>JavaFX</span><span>JUnit</span></div></article><article class="p"><figure><img src="img/charge.svg" alt="Illustration d’un questionnaire mobile et de résultats en barres" loading="lazy"></figure><div class="top"><div><div class="kind">Mobile et web · Projet en équipe</div><h3>Évaluation de la charge mentale</h3></div></div><ul><li>Objectif : mesurer la charge mentale, seul ou en groupe.</li><li>Méthode : questionnaires à échelles, comptes utilisateurs et graphiques.</li><li>Résultat : une application Android et un site web.</li></ul><div class="stack"><span>React Native</span><span>Expo</span><span>Firebase</span><span>JavaScript</span></div></article></div>
+<div class="more"><button type="button" class="btn alt" id="voirplus" aria-controls="plist" aria-expanded="false" hidden>Voir plus</button></div>
+</div></section>
+
+<section class="band" id="certifications" style="padding-top:0"><div class="wrap">
+<h2>Certifications</h2>
+<div class="item" style="margin-bottom:0"><h3>Agents Course</h3><div class="meta">Hugging Face</div>
+<p style="margin:0">Formation sur les agents IA construits à partir de LLM.</p></div>
+</div></section>
+
+<style>
+.skills{background:var(--card);border-block:1px solid var(--line)}
+.sk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:28px}
+.sk h3{font-size:17px;color:var(--teal);margin-bottom:10px}
+.sk p{margin:0;color:var(--soft)}
+</style>
+<section class="band skills" id="competences"><div class="wrap">
+<h2>Compétences</h2>
+<div class="sk" id="sklist"><div><h3>Machine learning</h3><p>scikit-learn, LightGBM, XGBoost, PyTorch, validation et évaluation des modèles, séries temporelles</p></div><div><h3>Data engineering</h3><p>SQL, pipelines ETL, SSIS, Airflow, Spark, modélisation en étoile, PostgreSQL, SQL Server</p></div><div><h3>BI et visualisation</h3><p>Power BI (DAX), Tableau, Excel, indicateurs et tableaux de bord</p></div><div><h3>NLP</h3><p>spaCy, Hugging Face Transformers, affinage de modèles (RoBERTa), embeddings, LLM, recherche d'information</p></div><div><h3>Développement</h3><p>Java (Spring Boot), Django REST Framework, React, React Native, API REST</p></div><div><h3>Connaissances</h3><p>RDF, OWL, SPARQL, qualité des données</p></div><div><h3>Outils</h3><p>Python, Git, GitLab, Docker, Linux, LaTeX · Français (maternelle), anglais (B2)</p></div></div>
+</div></section>
+
+<style>
+.contact .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center}
+.contact p{margin:6px 0 0;color:var(--soft)}
+footer{padding:20px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+<div><h2 style="margin-bottom:8px">Me contacter</h2><p>abdelkarim.elmassaoudi1@gmail.com · Saint-Ouen, France</p></div>
+<div class="btns"><a class="btn" href="mailto:abdelkarim.elmassaoudi1@gmail.com">Écrire un e-mail</a><a class="btn alt" href="https://www.linkedin.com/in/abdelkarim-el-massaoudi-1a3866203/">LinkedIn</a><a class="btn alt" href="https://github.com/AbdelkarimElm">GitHub</a></div>
+</div></section>
+<footer><div class="wrap">© 2026 Abdelkarim El Massaoudi</div></footer>
+
+<style>
+:root{--tint:light-dark(#f2f6fc,#151a22);--accent:light-dark(#1f4e8c,#8fb2e6);--shadow:light-dark(rgba(22,43,77,.10),rgba(0,0,0,.45))}
+h1,h2,h3{font-family:"Sora","Inter",system-ui,sans-serif}
+nav{background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px)}
+header.band{background:radial-gradient(900px 500px at 85% 10%,color-mix(in srgb,var(--accent) 16%,transparent),transparent 70%),var(--tint);border-bottom:1px solid var(--line)}
+.hero{grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr)}
+.hero h1{font-size:clamp(36px,5.6vw,62px)}
+.tags span{background:var(--bg);border-radius:999px}
+.btn{border-radius:999px;transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px var(--shadow)}
+:root .btn:not(.alt){color:light-dark(#fff,#0f1720)}
+.btn.alt{border:1.5px solid var(--line);background:var(--bg)}
+.portrait{justify-self:center}
+.frame{width:clamp(200px,26vw,300px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;overflow:hidden;background:linear-gradient(145deg,#1f4e8c,#4a7fc4);color:#fff;font:700 72px "Sora",system-ui,sans-serif;border:8px solid var(--bg);box-shadow:0 24px 50px var(--shadow)}
+.frame img{width:100%;height:100%;object-fit:cover}
+h2{display:flex;align-items:center;gap:14px}
+h2::before{content:"";width:6px;height:.9em;border-radius:3px;background:var(--accent)}
+.grid{gap:28px}
+.p{padding:0;gap:12px;border-radius:16px;overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s}
+.p:hover{transform:translateY(-4px);box-shadow:0 18px 40px var(--shadow);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.p figure{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px}
+.p>:not(figure){margin-inline:22px}
+.p .top{margin-top:8px}
+.p .kind{font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.p h3{font-size:19px;line-height:1.3}
+.p ul{padding-left:18px;font-size:15px;color:var(--soft)}
+.p li::marker{color:var(--accent)}
+.p>a{font-weight:600;text-decoration:none}
+.p>a::after{content:" →"}
+.p .stack{margin-bottom:22px}
+.p .stack span{border-radius:999px;font-weight:500}
+.item{position:relative;border-left-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.item::before{content:"";position:absolute;left:-7px;top:10px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.skills{background:var(--tint)}
+.sk{gap:18px}
+.sk>div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px}
+.contact{background:#14315a;color:#fff}
+.contact h2::before{background:#8fb2e6}
+.contact p{color:#c9d8ee}
+.contact .btn:not(.alt){background:#fff;color:#14315a;border:0}
+.contact .btn.alt{background:transparent;color:#fff;border:1.5px solid #7f9cc7}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.portrait{order:-1;justify-self:start}.frame{width:160px;font-size:44px}}
+</style>
+<style>
+.more{display:flex;justify-content:center;margin-top:32px}
+.more button{font:600 16px "Inter",system-ui,sans-serif;color:var(--ink);cursor:pointer}
+.more [hidden],.grid .p[hidden]{display:none}
+</style>
+<script>
+(function(){
+var cards=[].slice.call(document.querySelectorAll('#plist .p'),6),btn=document.getElementById('voirplus'),open=false;
+function show(){cards.forEach(function(c){c.hidden=!open});btn.textContent=open?'Voir moins':'Voir plus';btn.setAttribute('aria-expanded',open)}
+btn.hidden=!cards.length;show();
+btn.addEventListener('click',function(){open=!open;show();if(!open)document.getElementById('projets').scrollIntoView()});
+})();
+</script>
+</body>
+</html>
